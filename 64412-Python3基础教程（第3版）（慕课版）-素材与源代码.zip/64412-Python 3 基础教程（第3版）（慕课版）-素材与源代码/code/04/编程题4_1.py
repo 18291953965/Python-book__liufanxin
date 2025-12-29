@@ -1,0 +1,10 @@
+A={1,2,3,4,5}
+B={4,5,6,7,8}
+print('A =',A)
+print('B =',B)
+print('A - B =',A-B)
+print('A | B =',A|B)
+print('A & B =',A&B)
+x=eval(input("请输入一个数："))
+print(x,'in A =',x in A)
+print(x,'in B =',x in B)

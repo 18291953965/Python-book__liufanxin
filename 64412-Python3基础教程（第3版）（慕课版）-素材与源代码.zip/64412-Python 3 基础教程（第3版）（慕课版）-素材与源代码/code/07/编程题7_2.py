@@ -1,0 +1,5 @@
+c=input('请输入一个字符：')
+f=open('data721.txt')
+cs=f.read()
+print(c,'在字符串',cs,'中出现的次数为：',cs.count(c))
+f.close()

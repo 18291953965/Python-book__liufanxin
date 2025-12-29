@@ -1,0 +1,6 @@
+f=open('test2-03.txt','w')
+print('绝句',file=f)
+print('杜甫',file=f)
+print('两个黄鹂鸣翠柳，一行白鹭上青天。',file=f)
+print('窗含西岭千秋雪，门泊东吴万里船。',file=f)
+f.close()

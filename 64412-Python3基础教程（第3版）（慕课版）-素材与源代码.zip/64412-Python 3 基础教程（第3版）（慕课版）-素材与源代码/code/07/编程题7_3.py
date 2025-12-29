@@ -1,0 +1,6 @@
+f=open('data721.txt')
+cs=f.read()
+f.close()
+f=open('data722.txt','w')
+cs=f.write(cs[::-1])
+f.close()
